@@ -9,7 +9,8 @@ const tasks = require("./tasks");
 
 
 app.use(cors({
-  origin: 'http://localhost:4200'
+  origin: ['http://localhost:4200', "https://frontend-pti2608.vercel.app"]
+  
 }));
 
 app.use(express.urlencoded({ extended:false }));
