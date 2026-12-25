@@ -9,7 +9,7 @@ const tasks = require("./tasks");
 
 
 app.use(cors({
-  origin: ['http://localhost:4200', "https://frontend-pti2608.vercel.app"]
+  origin: ['http://localhost:4200', "https://frontend-pti2608.onrender.com"]
   
 }));
 
