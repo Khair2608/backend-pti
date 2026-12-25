@@ -1,0 +1,242 @@
+<div>
+  <div class="flex justify-center items-center gap-50 text-xl">
+    <h1>Truck num</h1>
+    <h1>Driver name</h1>
+    <h1>Date</h1>
+  </div>
+  @for (item of items; track $index) {
+    <div class="flex justify-center items-center gap-50 text-xl">
+      <h1></h1>
+    </div>
+  }
+</div>
+[
+    {
+        "id": 1798212604355,
+        "truckNumber": "1852",
+        "driverName": "SAID HUSSEIN",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212627164,
+        "truckNumber": "1879",
+        "driverName": "DARREL TURK",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212662971,
+        "truckNumber": "1829",
+        "driverName": "MAURO SAENZ",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212729187,
+        "truckNumber": "1635",
+        "driverName": "ABDELJALIL LKHOUIR",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212735668,
+        "truckNumber": "1763",
+        "driverName": "FRESENAI TAKELE HAILESELASSIE",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212744747,
+        "truckNumber": "1500",
+        "driverName": "RAUL JOSELO CASANOVA YAN",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212755732,
+        "truckNumber": "851",
+        "driverName": "ANVAR ABDULLAEV",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212769107,
+        "truckNumber": "1592",
+        "driverName": "BERNARD JAMES",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212778443,
+        "truckNumber": "1832",
+        "driverName": "ROMANITTA DESARAY STITH",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212805891,
+        "truckNumber": "1441",
+        "driverName": "MALCOLM LEFTWICH",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212814011,
+        "truckNumber": "1589",
+        "driverName": "RONALD MOORE",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212825987,
+        "truckNumber": "1794",
+        "driverName": "ADOLPHE WILKENS",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212834691,
+        "truckNumber": "1587",
+        "driverName": "ROBERT YLISSE ARIUS",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212845028,
+        "truckNumber": "1878",
+        "driverName": "BELIZAIRE  JEAN BERTHO",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212852539,
+        "truckNumber": "1803",
+        "driverName": "SIERRA MARIE WILLIAMS",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212875667,
+        "truckNumber": "1744",
+        "driverName": "CELICIA MYTIA PEARSON",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212884995,
+        "truckNumber": "1691",
+        "driverName": "KOZIMJON IBRAGIMOV",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212893771,
+        "truckNumber": "1729",
+        "driverName": "KEVIN VELASQUEZ TORRES",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212903323,
+        "truckNumber": "1882",
+        "driverName": "MILVIO ARIEL JR COISCOU",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212911740,
+        "truckNumber": "1787",
+        "driverName": "JEAN WILLY",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212921619,
+        "truckNumber": "1414",
+        "driverName": "MIRZABEK RADJABOV",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212935571,
+        "truckNumber": "1411",
+        "driverName": "NARCISSE BRANDON MICHAEL",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212950835,
+        "truckNumber": "1877",
+        "driverName": "MICHAEL EVANS",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212965715,
+        "truckNumber": "1828",
+        "driverName": "AHMONTAE MCDOUGAL",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212975739,
+        "truckNumber": "1313",
+        "driverName": "FRANCKY ALCY",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212982931,
+        "truckNumber": "1655",
+        "driverName": "LEE ROWLAND PORCH",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798212998731,
+        "truckNumber": "1485",
+        "driverName": "IWASINGYA PAUL KASEREKA",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213006027,
+        "truckNumber": "1528",
+        "driverName": "JAWED JAWED",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213022795,
+        "truckNumber": "1725",
+        "driverName": "RICHARD HEPPEARD",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213030611,
+        "truckNumber": "1820",
+        "driverName": "MISTY RUTLEDGE",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213038604,
+        "truckNumber": "1382",
+        "driverName": "EDDY DURAN",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213046395,
+        "truckNumber": "1833",
+        "driverName": "JOSEPH LEDOUX",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213054451,
+        "truckNumber": "1836",
+        "driverName": "MATHERLY SAMUEL HARRISON, JR",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213071419,
+        "truckNumber": "1837",
+        "driverName": "RICHARDSON ALFRED",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213084515,
+        "truckNumber": "1847",
+        "driverName": "JONES ANDRE E",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213092635,
+        "truckNumber": "1852",
+        "driverName": "HUSSEIN SAID MOHAMMED",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213100172,
+        "truckNumber": "1864",
+        "driverName": "MICHAEL JOSEPH",
+        "date": "2026-12-25"
+    },
+    {
+        "id": 1798213108483,
+        "truckNumber": "1814",
+        "driverName": "STEVENSON BIEN AIME",
+        "date": "2026-12-25"
+    }
+]
