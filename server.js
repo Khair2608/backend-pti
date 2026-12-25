@@ -9,7 +9,7 @@ const tasks = require('./tasks');
 const app = express();
 
 app.use(cors({
-    origin: 'http://localhost:4200'
+    origin: ['http://localhost:4200', "https://frontend-pti2608.onrender.com"],
 }));
 
 app.use(express.json());
