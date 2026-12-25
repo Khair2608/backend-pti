@@ -1,22 +1,20 @@
-const mongoose = require('mongoose');
-const Schema = mongoose.Schema;
 
-const taskSchema = new Schema({
-    truckNum:{
-        type:String,
-        required:true
+const mongoose = require('mongoose');
+
+const taskSchema = new mongoose.Schema({
+    date: {
+        type: Date,
+        required: true
+    },
+    truckNum: {
+        type: String,
+        required: true,
+        trim: true
     },
     driverName: {
         type: String,
-        required: true
-    },
-    id: {
-        type: Number,
-        required: true
-    },
-    date: {
-        type: String,
-        required: true
+        required: true,
+        trim: true
     }
 });
 
