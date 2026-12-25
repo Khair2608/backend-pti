@@ -17,7 +17,11 @@ app.use(express.json());
 
 app.use('/pti', tasks);
 
-app.all('*', (req, res) => res.status(404).send("Route not found.\nCheck the path!"));
+app.use((req, res) => {
+    res.status(404).json({
+        message: 'Route not found'
+    });
+});
 
 // Start server
 const PORT = process.env.PORT || 3000;
